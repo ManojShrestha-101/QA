@@ -1,0 +1,18 @@
+
+{
+  "contactDetails": {
+    "firstName": "Rajan",
+    "lastName": "Dongol",
+    "dob": "2023-01-09",
+    "email": "rajan@dongol.com",
+    "phone": "3636363636",
+    "address": "Khusibun",
+    "city": "Kathmandu",
+    "state": "Bagmati",
+    "postal": "62701",
+    "country": "India"
+  },
+  "editContact": {
+    "lastName": "Tuladhar"
+  }
+}
